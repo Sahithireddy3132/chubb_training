@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSphere - Online Shopping</title>
+    <link rel="stylesheet" href="./product.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">✦ ShopSphere</div>
+        <p>Discover amazing products at amazing prices</p>
+    </header>
+
+    <main class="container">
+
+        <div class="top-bar">
+            <div>
+                <h2>Explore Products</h2>
+                <p>Find your favourite products here!</p>
+            </div>
+
+            <button id="loadBtn" onclick="loadProducts()">
+                Load Products
+            </button>
+        </div>
+
+        <p id="status">Click Load Products to view products.</p>
+
+        <div class="products" id="productContainer"></div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ShopSphere | Online Shopping Store</p>
+    </footer>
+
+    <script src="./product.js"></script>
+</body>
+</html>
