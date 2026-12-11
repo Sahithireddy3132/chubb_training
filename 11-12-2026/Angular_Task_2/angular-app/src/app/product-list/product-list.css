@@ -1,0 +1,98 @@
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: #263b70;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  background: white;
+}
+
+th {
+  background-color: #263b70;
+  color: white;
+  padding: 14px;
+}
+
+td {
+  padding: 13px;
+  border: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f5fa;
+}
+
+.in-stock {
+  color: green;
+  font-weight: bold;
+}
+
+.low-stock {
+  color: orange;
+  font-weight: bold;
+}
+
+.out-stock {
+  color: red;
+  font-weight: bold;
+}
+
+button {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  margin: 8px;
+}
+
+.show-btn {
+  background-color: #263b70;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+}
+
+.clear-btn {
+  background-color: #e67e22;
+}
+
+.empty {
+  color: red;
+  font-weight: bold;
+  padding: 25px;
+}
+
+.category-section {
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #f2f5fa;
+  border-radius: 8px;
+}
+
+.category-section select {
+  padding: 8px;
+  margin-left: 10px;
+}
+
+.category-section p {
+  color: #263b70;
+  margin-top: 20px;
+}

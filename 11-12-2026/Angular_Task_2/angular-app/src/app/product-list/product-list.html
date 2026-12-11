@@ -1,0 +1,112 @@
+
+<div class="container">
+
+  <h1>Product List Management</h1>
+
+  <p class="subtitle">Manage Your Products</p>
+
+  <button class="show-btn" (click)="toggleProducts()">
+    @if (showProducts) {
+      Hide Products
+    } @else {
+      Show Products
+    }
+  </button>
+
+  @if (showProducts) {
+
+    <table>
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>ID</th>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Stock</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        @for (product of products; track product.id; let i = $index) {
+          <tr>
+            <td>{{ i + 1 }}</td>
+            <td>{{ product.id }}</td>
+            <td>{{ product.name }}</td>
+            <td>₹{{ product.price }}</td>
+            <td>{{ product.stock }}</td>
+
+            <td>
+              @if (product.stock > 5) {
+                <span class="in-stock">In Stock</span>
+              } @else if (product.stock >= 1 && product.stock <= 5) {
+                <span class="low-stock">Low Stock</span>
+              } @else {
+                <span class="out-stock">Out of Stock</span>
+              }
+            </td>
+
+            <td>
+              <button class="delete-btn" (click)="deleteProduct(product.id)">
+                Delete
+              </button>
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="7" class="empty">
+              No products available
+            </td>
+          </tr>
+        }
+
+      </tbody>
+    </table>
+
+    <button class="clear-btn" (click)="clearAllProducts()">
+      Clear All Products
+    </button>
+
+  }
+
+  <div class="category-section">
+
+    <h2>Product Categories</h2>
+
+    <label>Select Category:</label>
+
+    <select
+      [value]="selectedCategory"
+      (change)="selectedCategory = $any($event.target).value">
+
+      <option value="Electronics">Electronics</option>
+      <option value="Accessories">Accessories</option>
+      <option value="Furniture">Furniture</option>
+
+    </select>
+
+    @switch (selectedCategory) {
+
+      @case ('Electronics') {
+        <p>Electronics category contains laptops, smartphones and monitors.</p>
+      }
+
+      @case ('Accessories') {
+        <p>Accessories category contains keyboards and mice.</p>
+      }
+
+      @case ('Furniture') {
+        <p>Furniture category contains chairs, tables and desks.</p>
+      }
+
+      @default {
+        <p>Please select a valid category.</p>
+      }
+
+    }
+
+  </div>
+
+</div>

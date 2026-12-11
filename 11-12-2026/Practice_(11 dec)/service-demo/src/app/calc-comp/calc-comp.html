@@ -1,0 +1,33 @@
+
+<div class="container">
+
+  <h1>Angular Calculator</h1>
+
+  <h3>Hardcoded Values: A = 3 and B = 4</h3>
+
+  <div class="buttons">
+
+    <button (click)="add()">ADD</button>
+
+    <button (click)="sub()">SUB</button>
+
+    <button (click)="mul()">MUL</button>
+
+    <button (click)="div()">DIV</button>
+
+  </div>
+
+  @if (result !== null) {
+
+    <div class="result">
+
+      <h2>{{ operation }} Result</h2>
+
+      <h1>{{ result }}</h1>
+
+    </div>
+
+  }
+
+</div>
+

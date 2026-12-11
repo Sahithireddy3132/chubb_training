@@ -1,0 +1,33 @@
+
+<div class="child-container">
+
+  <h3>Child Component – Update Marks</h3>
+
+  <hr>
+
+  @for (subject of subjects; track subject; let i = $index) {
+
+    <div class="subject-row">
+
+      <span>{{ subject }}</span>
+
+      <div class="controls">
+
+        <button (click)="changeMark(i, -1)">−</button>
+
+        <span>{{ marks[i] }}</span>
+
+        <button (click)="changeMark(i, 1)">+</button>
+
+      </div>
+
+    </div>
+
+  }
+
+  <button class="reset-btn" (click)="resetMarks()">
+    Reset Marks
+  </button>
+
+</div>
+
