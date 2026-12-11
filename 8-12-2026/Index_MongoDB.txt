@@ -1,0 +1,149 @@
+use admin
+switched to db admin
+use IndexDemoDB
+switched to db IndexDemoDB
+db.createCollection("employees")
+{ ok: 1 }
+
+for (let i = 1; i <= 100000; i += 1000) {
+
+    let employees = [];
+    for (let j = i; j < i + 1000; j++) {
+
+        employees.push({
+            employeeId: j,
+            name: "Employee" + j,
+            email: "employee" + j + "@example.com",
+            department: ["IT", "HR", "Finance", "Sales"][j % 4],
+            salary: 30000 + (j % 70000),
+            city: ["Hyderabad", "Mumbai", "Delhi"][j % 3]
+        });
+    }
+
+    db.employees.insertMany(employees);
+}
+    '305': ObjectId('6b17efeb69715ac25a69a599'),
+    '974': ObjectId('6b17efeb69715ac25a69a836'),
+    '975': ObjectId('6b17efeb69715ac25a69a837'),
+    '976': ObjectId('6b17efeb69715ac25a69a838'),
+    '977': ObjectId('6b17efeb69715ac25a69a839'),
+    '978': ObjectId('6b17efeb69715ac25a69a83a'),
+    '979': ObjectId('6b17efeb69715ac25a69a83b'),
+    '980': ObjectId('6b17efeb69715ac25a69a83c'),
+    '981': ObjectId('6b17efeb69715ac25a69a83d'),
+    '982': ObjectId('6b17efeb69715ac25a69a83e'),
+    '983': ObjectId('6b17efeb69715ac25a69a83f'),
+    '984': ObjectId('6b17efeb69715ac25a69a840'),
+    '985': ObjectId('6b17efeb69715ac25a69a841'),
+    '986': ObjectId('6b17efeb69715ac25a69a842'),
+    '987': ObjectId('6b17efeb69715ac25a69a843'),
+    '988': ObjectId('6b17efeb69715ac25a69a844'),
+    '989': ObjectId('6b17efeb69715ac25a69a845'),
+    '990': ObjectId('6b17efeb69715ac25a69a846'),
+    '991': ObjectId('6b17efeb69715ac25a69a847'),
+    '992': ObjectId('6b17efeb69715ac25a69a848'),
+    '993': ObjectId('6b17efeb69715ac25a69a849'),
+    '994': ObjectId('6b17efeb69715ac25a69a84a'),
+    '995': ObjectId('6b17efeb69715ac25a69a84b'),
+    '996': ObjectId('6b17efeb69715ac25a69a84c'),
+    '997': ObjectId('6b17efeb69715ac25a69a84d'),
+    '998': ObjectId('6b17efeb69715ac25a69a84e'),
+    '999': ObjectId('6b17efeb69715ac25a69a84f')
+  }
+}
+db.employees.getIndexes()
+[ { v: 2, key: { _id: 1 }, name: '_id_' } ]
+db.employees.find({
+    email: "employee75000@example.com"
+})
+{
+  _id: ObjectId('6b17efeb69715ac25a6946a7'),
+  employeeId: 75000,
+  name: 'Employee75000',
+  email: 'employee75000@example.com',
+  department: 'IT',
+  salary: 35000,
+  city: 'Hyderabad'
+}
+db.employees.find({
+    email: "employee75000@example.com"
+}).explain("executionStats").executionStats
+{
+  executionSuccess: true,
+  nReturned: 1,
+  executionTimeMillis: 54,
+  totalKeysExamined: 0,
+  totalDocsExamined: 100000,
+  executionStages: {
+    isCached: false,
+    stage: 'COLLSCAN',
+    filter: { email: [Object] },
+    nReturned: 1,
+    executionTimeMillisEstimate: 50,
+    works: 100001,
+    advanced: 1,
+    needTime: 99999,
+    needYield: 0,
+    saveState: 3,
+    restoreState: 3,
+    isEOF: 1,
+    direction: 'forward',
+    docsExamined: 100000
+  }
+}
+db.employees.createIndex({ email: 1 })
+email_1
+db.employees.find({
+    email: "employee75000@example.com"
+}).explain("executionStats").executionStats
+{
+  executionSuccess: true,
+  nReturned: 1,
+  executionTimeMillis: 26,
+  totalKeysExamined: 1,
+  totalDocsExamined: 1,
+  executionStages: {
+    isCached: false,
+    stage: 'FETCH',
+    nReturned: 1,
+    executionTimeMillisEstimate: 25,
+    works: 2,
+    advanced: 1,
+    needTime: 0,
+    needYield: 0,
+    saveState: 1,
+    restoreState: 1,
+    isEOF: 1,
+    docsExamined: 1,
+    alreadyHasObj: 0,
+    inputStage: {
+      stage: 'IXSCAN',
+      nReturned: 1,
+      executionTimeMillisEstimate: 25,
+      works: 2,
+      advanced: 1,
+      needTime: 0,
+      needYield: 0,
+      saveState: 1,
+      restoreState: 1,
+      isEOF: 1,
+      keyPattern: [Object],
+      indexName: 'email_1',
+      isMultiKey: false,
+      multiKeyPaths: [Object],
+      isUnique: false,
+      isSparse: false,
+      isPartial: false,
+      indexVersion: 2,
+      direction: 'forward',
+      indexBounds: [Object],
+      keysExamined: 1,
+      seeks: 1,
+      dupsTested: 0,
+      dupsDropped: 0
+    }
+  }
+}
+IndexDemoDB
+
+
