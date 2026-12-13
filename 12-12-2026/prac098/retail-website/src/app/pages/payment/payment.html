@@ -1,0 +1,71 @@
+
+<div class="payment-container">
+
+    @if (!paymentDone) {
+
+        <h2>Payment Page</h2>
+
+        @if (cartItems.length > 0) {
+
+            <h3>Order Summary</h3>
+
+            @for (item of cartItems; track item.product.id) {
+
+                <div class="payment-item">
+
+                    <h3>{{ item.product.name }}</h3>
+
+                    <p>Product ID: {{ item.product.id }}</p>
+
+                    <p>Price: ₹{{ item.product.price }}</p>
+
+                    <p>Quantity: {{ item.quantity }}</p>
+
+                    <p>
+                        Subtotal:
+                        ₹{{ item.product.price * item.quantity }}
+                    </p>
+
+                </div>
+
+            }
+
+            <h2 class="total">
+                Total Amount: ₹{{ totalPrice }}
+            </h2>
+
+            <button class="pay-btn" (click)="payNow()">
+                Pay Now
+            </button>
+
+        } @else {
+
+            <h3>Your cart is empty!</h3>
+
+            <button (click)="goHome()">
+                Continue Shopping
+            </button>
+
+        }
+
+    } @else {
+
+        <div class="success-container">
+
+            <h1>✓</h1>
+
+            <h2>Payment Successful!</h2>
+
+            <p>Your payment has been completed successfully.</p>
+
+            <p>Thank you for shopping with Retail.in!</p>
+
+            <button (click)="goHome()">
+                Continue Shopping
+            </button>
+
+        </div>
+
+    }
+
+</div>

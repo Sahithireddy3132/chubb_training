@@ -1,0 +1,70 @@
+
+<div class="cart-container">
+
+    <h2>Shopping Cart</h2>
+
+    @if (cartItems.length > 0) {
+
+        @for (item of cartItems; track item.product.id) {
+
+            <div class="cart-item">
+
+                <div class="product-info">
+
+                    <h3>{{ item.product.name }}</h3>
+
+                    <p>Product ID: {{ item.product.id }}</p>
+
+                    <p>Price: ₹{{ item.product.price }}</p>
+
+                </div>
+
+                <div class="quantity-controls">
+
+                    <button (click)="decrement(item.product.id)">
+                        −
+                    </button>
+
+                    <span>{{ item.quantity }}</span>
+
+                    <button (click)="increment(item.product.id)">
+                        +
+                    </button>
+
+                </div>
+
+                <p class="subtotal">
+                    ₹{{ item.product.price * item.quantity }}
+                </p>
+
+            </div>
+
+        }
+
+        <div class="cart-total">
+
+            <h2>Total: ₹{{ totalPrice }}</h2>
+
+            <button class="pay-btn" (click)="proceedToPay()">
+                Proceed to Pay
+            </button>
+
+        </div>
+
+    } @else {
+
+        <div class="empty-cart">
+
+            <h3>Your cart is empty!</h3>
+
+            <p>Add some products to continue shopping.</p>
+
+            <button (click)="goBack()">
+                Continue Shopping
+            </button>
+
+        </div>
+
+    }
+
+</div>

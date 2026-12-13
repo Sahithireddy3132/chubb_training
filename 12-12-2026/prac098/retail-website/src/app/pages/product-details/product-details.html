@@ -1,0 +1,43 @@
+@if (product) {
+
+    <div class="details-container">
+
+        <div class="product-image">
+            <img [src]="product.image" alt="{{ product.name }}">
+        </div>
+
+        <div class="product-info">
+
+            <h2>{{ product.name }}</h2>
+
+            <p class="category">
+                Category: {{ product.category }}
+            </p>
+
+            <h3>₹{{ product.price }}</h3>
+
+            <p>{{ product.description }}</p>
+
+            <button routerLink="/cart" (click)="addToCart()" class="cart-btn">
+                Add to Cart
+            </button>
+
+            <button class="back-btn" (click)="goBack()">
+                Back to Products
+            </button>
+
+        </div>
+
+    </div>
+
+} @else {
+
+    <h2 style="color: red;">Product Not Found!</h2>
+
+    <p>Product ID {{ productId }} does not exist.</p>
+
+    <button (click)="goBack()">
+        Back to Products
+    </button>
+
+}

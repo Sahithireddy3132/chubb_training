@@ -1,0 +1,21 @@
+.about-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+}
+
+.about-container h1 {
+    color: #232f3e;
+    text-align: center;
+}
+
+.about-container h2 {
+    color: #ff9900;
+    margin-top: 30px;
+}
+
+.about-container p,
+.about-container li {
+    font-size: 17px;
+    line-height: 1.8;
+}

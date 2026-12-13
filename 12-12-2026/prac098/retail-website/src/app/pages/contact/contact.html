@@ -1,0 +1,67 @@
+<div class="contact-container">
+
+    <h1>Contact Us</h1>
+
+    <p>We would love to hear from you!</p>
+
+    @if (!submitted) {
+
+        <form #contactForm="ngForm" (ngSubmit)="submitForm()">
+
+            <label>Name</label>
+
+            <input
+                type="text"
+                name="name"
+                [(ngModel)]="contact.name"
+                required
+                placeholder="Enter your name"
+            >
+
+            <label>Email</label>
+
+            <input
+                type="email"
+                name="email"
+                [(ngModel)]="contact.email"
+                required
+                email
+                placeholder="Enter your email"
+            >
+
+            <label>Subject</label>
+
+            <input
+                type="text"
+                name="subject"
+                [(ngModel)]="contact.subject"
+                required
+                placeholder="Enter subject"
+            >
+
+            <label>Message</label>
+
+            <textarea
+                name="message"
+                [(ngModel)]="contact.message"
+                required
+                placeholder="Enter your message">
+            </textarea>
+
+            <button type="submit" [disabled]="contactForm.invalid">
+                Submit
+            </button>
+
+        </form>
+
+    } @else {
+
+        <h2 class="success">
+            Thank you for contacting us!
+        </h2>
+
+        <p>We have received your message successfully.</p>
+
+    }
+
+</div>

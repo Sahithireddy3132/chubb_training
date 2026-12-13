@@ -1,0 +1,158 @@
+/* Main Navbar */
+
+.main-navbar {
+    background-color: #131921;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    gap: 18px;
+}
+
+
+/* Logo */
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff9900;
+}
+
+
+/* Delivery Location */
+
+.location {
+    display: flex;
+    flex-direction: column;
+    min-width: 135px;
+}
+
+.location small,
+.nav-item small {
+    color: #cccccc;
+    font-size: 12px;
+}
+
+.location strong,
+.nav-item strong {
+    font-size: 14px;
+}
+
+
+/* Search Box */
+
+.search-box {
+    display: flex;
+    flex: 1;
+    height: 42px;
+    max-width: 650px;
+}
+
+.search-box select {
+    width: 65px;
+    border: none;
+    background-color: #e6e6e6;
+    padding: 5px;
+    border-radius: 5px 0 0 5px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: none;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-btn {
+    width: 50px;
+    border: none;
+    background-color: #febd69;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+}
+
+
+/* Account and Orders */
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+
+/* Cart */
+
+.cart {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    white-space: nowrap;
+}
+
+
+/* Secondary Navbar */
+
+.secondary-navbar {
+    background-color: #232f3e;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 12px 22px;
+}
+
+.secondary-navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.secondary-navbar a:hover {
+    border: 1px solid white;
+    padding: 5px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .main-navbar {
+        flex-wrap: wrap;
+    }
+
+    .search-box {
+        order: 5;
+        flex-basis: 100%;
+        max-width: none;
+    }
+
+    .secondary-navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .location {
+        display: none;
+    }
+
+    .nav-item {
+        display: none;
+    }
+
+}

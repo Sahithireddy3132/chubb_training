@@ -1,0 +1,112 @@
+<div class="home-container">
+
+    <!-- Hero Banner -->
+
+    <section class="hero-banner">
+
+        <div class="hero-content">
+
+            <p>WELCOME TO RETAIL.IN</p>
+
+            <h1>Everything You Need, All in One Place!</h1>
+
+            <h2>Discover Amazing Deals</h2>
+
+            <p>Shop your favourite products at great prices.</p>
+
+            <button routerLink="/products">
+                Explore Products
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+            🛍️
+        </div>
+
+    </section>
+
+
+    <!-- Promotional Offers -->
+
+    <section class="offers-section">
+
+        <h2>Explore Our Offers</h2>
+
+        <div class="offers-container">
+
+            @for (offer of offers; track offer.color) {
+
+                <div class="offer-card" [class]="offer.color">
+
+                    <h3>{{ offer.title }}</h3>
+
+                    <p>{{ offer.subtitle }}</p>
+
+                    <h2>{{ offer.discount }}</h2>
+
+                    <div class="offer-image">
+                        <img [src]="offer.image" [alt]="offer.title">
+                    </div>
+
+                    <a routerLink="/products">
+                        Explore More →
+                    </a>
+
+                </div>
+
+            }
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Products -->
+
+    <section class="featured-section">
+
+        <h2>Trending Products</h2>
+
+        <div class="featured-container">
+
+            @for (product of products; track product.id) {
+
+                <div class="featured-card">
+
+                    <div class="product-image">
+                        <img [src]="product.image" [alt]="product.name">
+                    </div>
+
+                    <h3>{{ product.name }}</h3>
+
+                    <p class="price">₹{{ product.price }}</p>
+
+                    <button [routerLink]="['/products', product.id]">
+                        View Details
+                    </button>
+
+                </div>
+
+            }
+
+        </div>
+
+    </section>
+
+
+    <!-- Shopping Banner -->
+
+    <section class="bottom-banner">
+
+        <h2>Great Products. Great Prices.</h2>
+
+        <p>Your next favourite product is just a click away!</p>
+
+        <button routerLink="/products">
+            Start Shopping
+        </button>
+
+    </section>
+
+</div>

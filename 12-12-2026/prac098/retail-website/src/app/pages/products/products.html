@@ -1,0 +1,108 @@
+
+<h2>All Products</h2>
+
+<!-- Search and View Cart -->
+
+<div class="search-container">
+
+    <input
+        type="text"
+        [(ngModel)]="searchText"
+        placeholder="Search products..."
+    >
+
+    <button
+        class="view-cart-btn"
+        [disabled]="cartService.getTotalQuantity() === 0"
+        (click)="goToCart()">
+
+        🛒 View Cart ({{ cartService.getTotalQuantity() }})
+
+    </button>
+
+</div>
+
+
+<!-- Product Listing -->
+
+<div class="product-container">
+
+    @for (product of filteredProducts; track product.id) {
+
+        <div class="product-card">
+
+            <!-- Product Image -->
+
+            <a [routerLink]="['/products', product.id]"
+               class="product-link">
+
+                <div class="product-image">
+                    <img [src]="product.image" alt="{{ product.name }}">
+                </div>
+
+            </a>
+
+
+            <!-- Product Name -->
+
+            <a [routerLink]="['/products', product.id]"
+               class="product-name">
+
+                <h3>{{ product.name }}</h3>
+
+            </a>
+
+            <p class="category">{{ product.category }}</p>
+
+            <p class="price">₹{{ product.price }}</p>
+
+            <p>{{ product.description }}</p>
+
+
+            <!-- Cart Controls -->
+
+            @if (getQuantity(product.id) === 0) {
+
+                <button
+                    class="cart-btn"
+                    (click)="addToCart(product.id)">
+
+                    Add to Cart
+
+                </button>
+
+            } @else {
+
+                <div class="quantity-controls">
+
+                    <button
+                        class="quantity-btn"
+                        (click)="decrement(product.id)">
+
+                        −
+
+                    </button>
+
+                    <span>{{ getQuantity(product.id) }}</span>
+
+                    <button
+                        class="quantity-btn"
+                        (click)="increment(product.id)">
+
+                        +
+
+                    </button>
+
+                </div>
+
+            }
+
+        </div>
+
+    } @empty {
+
+        <h3>No products found!</h3>
+
+    }
+
+</div>
