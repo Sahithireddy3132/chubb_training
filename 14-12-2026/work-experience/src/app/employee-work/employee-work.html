@@ -1,0 +1,49 @@
+<h2>Employee Work Experience</h2>
+
+<form [formGroup]="employeeWorkForm"
+      (ngSubmit)="submitEmployeeWork()">
+
+    <label>Employee Name:</label>
+    <br><br>
+    <input type="text" formControlName="employeeName">
+
+    <br><br>
+    <label>Email:</label>
+    <br><br>
+    <input type="email" formControlName="email">
+    <br><br>
+
+    <div formArrayName="experiences">
+    
+        @for(experience of experiences.controls; track experience; let i = $index){
+            <h3>Experience {{ i + 1 }}</h3>
+            <button type="button" (click)="removeExperience(i)">Remove Experience</button>
+            <fieldset [formGroupName]="i">
+                <label>Company Name:</label>
+                <input type="text" formControlName="company">
+                <br><br>
+                <label>Designation:</label>
+                <input type="text" formControlName="designation">
+                <br><br>
+                <label>Years of Experience:</label>
+                <input type="number" formControlName="yearsOfExperience">
+                <label>Previous Salary:</label>
+                <input type="number" formControlName="previousSalary">
+            </fieldset>
+        }
+    </div>
+
+    <button type="button" (click)="addExperience()">Add Experience</button>
+    <br><br>
+
+    <p>Total Companies: {{ totalCompanies }}</p>
+    <p>Total Experience: {{ totalExperience }}</p>
+
+    <button type="submit" [disabled]="!employeeWorkForm.valid || totalCompanies === 0">Submit</button>
+</form>
+
+<hr>
+
+<h3>Live Form Data</h3>
+
+<pre>{{ employeeWorkForm.value | json }}</pre>
