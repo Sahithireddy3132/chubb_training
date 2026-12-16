@@ -1,0 +1,107 @@
+
+.container {
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 900px;
+  border: 1px solid #ddd;
+  border-radius: 18px;
+  font-family: Arial, sans-serif;
+  background-color: white;
+}
+
+h2 {
+  margin-top: 5px;
+}
+
+.cart-section {
+  text-align: center;
+  padding: 20px;
+}
+
+.cart-section p {
+  color: gray;
+  font-size: 16px;
+}
+
+.cart-section h1 {
+  font-size: 55px;
+  margin: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  background-color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.add-btn {
+  background-color: black;
+  color: white;
+  border: none;
+  margin-left: 8px;
+}
+
+.remove-btn {
+  color: #555;
+}
+
+.subscribers {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.subscriber {
+  flex: 1;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+
+.subscriber h3 {
+  margin-top: 5px;
+}
+
+.subscriber p {
+  color: gray;
+}
+
+.subscriber h2 {
+  font-size: 28px;
+}
+
+.subscriber button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.console {
+  background-color: #171717;
+  color: white;
+  padding: 15px;
+  height: 125px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.console p {
+  color: #ccc;
+}
+
+.reset-btn {
+  width: 100%;
+  margin-top: 15px;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+  .subscribers {
+    flex-direction: column;
+  }
+}

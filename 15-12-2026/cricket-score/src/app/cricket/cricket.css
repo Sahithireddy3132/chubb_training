@@ -1,0 +1,93 @@
+
+.container {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  font-family: Arial, sans-serif;
+  background-color: white;
+}
+
+.score-card {
+  background-color: #194632;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.score-card h3 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.score-card h1 {
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+.score-card p {
+  color: #d0dcd5;
+}
+
+.score-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  padding: 8px 18px;
+  background: transparent;
+  color: white;
+}
+
+.score-buttons button,
+.reset-btn {
+  border-color: #64816f;
+}
+
+.reset-btn {
+  margin-top: 10px;
+}
+
+.subscribers {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.subscriber {
+  flex: 1;
+  text-align: center;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.subscriber h3 {
+  font-size: 15px;
+}
+
+.subscriber h2 {
+  margin: 20px 0;
+}
+
+.subscriber button {
+  color: black;
+  background-color: white;
+}
+
+button:hover {
+  opacity: 0.75;
+}
+
+@media (max-width: 500px) {
+  .subscribers {
+    flex-direction: column;
+  }
+}

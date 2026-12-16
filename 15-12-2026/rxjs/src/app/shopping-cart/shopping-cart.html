@@ -1,0 +1,47 @@
+<div class="container">
+
+  <h2>🛒 Shopping Cart</h2>
+
+  <div class="cart-section">
+    <p>Current Cart Count</p>
+    <h1>{{ cartCount | async }}</h1>
+
+    <button class="remove-btn" (click)="removeProduct()">
+      − Remove
+    </button>
+
+    <button class="add-btn" (click)="addProduct()">
+      + Add Product
+    </button>
+  </div>
+
+  <div class="subscribers">
+
+    <div class="subscriber">
+      <h3>Subscriber 1</h3>
+      <p>{{ user1 ? 'Subscribed' : 'Not subscribed' }}</p>
+      <h2>{{ user1 ? (user1 | async) : '—' }}</h2>
+
+      <button (click)="subscribeUser1()">Subscribe</button>
+    </div>
+
+    <div class="subscriber">
+      <h3>Subscriber 2</h3>
+      <p>{{ user2 ? 'Subscribed' : 'Not subscribed' }}</p>
+      <h2>{{ user2 ? (user2 | async) : '—' }}</h2>
+
+      <button (click)="subscribeUser2()">Subscribe</button>
+    </div>
+
+  </div>
+
+  <div class="console">
+    <p>Console output</p>
+    <p>Subscriber values will appear here.</p>
+  </div>
+
+  <button class="reset-btn" (click)="resetDemo()">
+    Reset Demo
+  </button>
+
+</div>
