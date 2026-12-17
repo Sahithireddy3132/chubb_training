@@ -1,0 +1,25 @@
+<h1>Our Policies</h1>
+
+<table border="1" cellpadding="10" cellspacing="0">
+
+  <tr>
+    <th>Policy ID</th>
+    <th>Policy Type</th>
+    <th>Action</th>
+  </tr>
+
+  @for (policy of policies; track policy.id) {
+    <tr>
+      <td>{{ policy.id }}</td>
+
+      <td>{{ policy.type }}</td>
+
+      <td>
+        <button [routerLink]="['/policy-details', policy.id]">
+          View Details
+        </button>
+      </td>
+    </tr>
+  }
+
+</table>

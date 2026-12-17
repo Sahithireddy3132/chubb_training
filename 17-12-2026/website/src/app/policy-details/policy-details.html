@@ -1,0 +1,13 @@
+<h1>Policy Details</h1>
+
+@if (policy) {
+  <p>ID: {{ policy.id }}</p>
+  <p>Type: {{ policy.type }}</p>
+  <p>Description: {{ policy.description }}</p>
+  <p>Coverage: {{ policy.coverage }}</p>
+  <p>Premium: {{ policy.premium }}</p>
+  <p>Terms: {{ policy.terms }}</p>
+}
+@else {
+  <p>Policy not found!</p>
+}

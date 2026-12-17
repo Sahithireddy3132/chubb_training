@@ -1,0 +1,27 @@
+<!-- Grade Pipe Demonstration -->
+ <h1>Grade Pipe Demonstration</h1>
+ <p>Score: {{ score }} | Grade: {{ score | grade }}</p>
+
+<!-- File Size Pipe Demonstration -->
+ <h1>File Size Pipe Demonstration</h1>
+ <p>File Size: {{ fileSize }} | Formatted: {{ fileSize | fileSize }}</p>
+
+<!-- Discount Pipe Demonstration -->
+<h2>Discount Pipe Demonstration</h2>
+
+<p>Original Price: {{ price | currency:'INR' }}</p>
+
+<p>Discount: {{ discountPercentage }}%</p>
+
+<p>
+  Final Amount:
+  {{ price | discount:discountPercentage | currency:'INR' }}
+</p>
+
+<hr>
+
+<p>Original Price: {{ 5000 | currency:'INR' }}</p>
+
+<p>Discount: 20%</p>
+
+<p>Final Amount: {{ 5000 | discount:20 | currency:'INR' }}</p>
