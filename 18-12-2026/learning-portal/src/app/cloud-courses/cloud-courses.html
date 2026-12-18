@@ -1,0 +1,23 @@
+<p>Selected Category: Cloud</p>
+<table border="1" cellspacing="0" cellpadding="5">
+    <tr>
+        <th>ID</th>
+        <th>Course</th>
+        <th>Category</th>
+        <th>Duration</th>
+        <th>Fee</th>
+        <th>Details</th>
+    </tr>
+    @for(course of courses; track course.id){
+        <tr>
+            <td>{{ course.id }}</td>
+            <td>{{ course.course }}</td>
+            <td>{{ course.category }}</td>
+            <td>{{ course.duration }}</td>
+            <td>{{ course.fee }}</td>
+            <td>
+                <button type="button">View Details</button>
+            </td>
+        </tr>
+    }
+</table>
