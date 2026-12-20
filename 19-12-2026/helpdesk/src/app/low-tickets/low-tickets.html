@@ -1,0 +1,33 @@
+<table border="1" cellspacing="0" cellpadding="5">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Issue</th>
+      <th>Department</th>
+      <th>Priority</th>
+      <th>Status</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- Ticket rows will go here -->
+     @for(ticket of ticketService.tickets(); track ticket.id) {
+        @if(ticket.priority === 'Low') {
+
+            <tr>
+                <td>{{ ticket.id }}</td>
+                <td>{{ ticket.issue }}</td>
+                <td>{{ ticket.department }}</td>
+                <td>{{ ticket.priority }}</td>
+                <td>{{ ticket.status }}</td>
+                <td>
+                    <a [routerLink]="['/dashboard/view-tickets', ticket.id]"
+                        [queryParams]="{from: 'low'}">
+                        View Details
+                    </a>
+                </td>
+            </tr>
+        }
+    }
+  </tbody>
+</table>

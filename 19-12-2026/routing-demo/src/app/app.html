@@ -1,0 +1,106 @@
+<!-- <a routerLink="/employees"
+   [queryParams]="{ department: 'IT' }">
+   IT Employees
+</a>
+
+&nbsp;
+
+<a routerLink="/employees"
+   [queryParams]="{ department: 'HR' }">
+   HR Employees
+</a>
+
+<hr>
+
+<router-outlet></router-outlet> -->
+
+
+
+<!-- Nested Routes for Employees -->
+ <!-- <h1>Company Portal</h1>
+
+<router-outlet></router-outlet> -->
+
+
+
+
+<!-- Eager and Lazy Loading Example -->
+ <!-- <h1>Company Portal</h1>
+
+<a routerLink="/">Home</a>
+&nbsp;
+
+<a routerLink="/payroll">Payroll</a>
+&nbsp;
+
+<a routerLink="/reports">Reports</a>
+
+<hr>
+
+<router-outlet></router-outlet> -->
+
+
+
+<!-- Authentication Example -->
+ <!-- <h1>Company Portal</h1>
+
+<a routerLink="/">Home</a>
+&nbsp;
+
+<a routerLink="/payroll">Payroll</a>
+&nbsp;
+
+<a routerLink="/reports">Reports</a>
+&nbsp;
+
+@if (auth.isLoggedIn()) {
+
+  <button (click)="logout()">Logout</button>
+
+} @else {
+
+  <a routerLink="/login">Login</a>
+
+}
+
+<hr>
+
+<router-outlet></router-outlet> -->
+
+
+
+
+<!-- Admin and Access Denied Routes -->
+<h1>Company Portal</h1>
+
+<a routerLink="/">Home</a>
+&nbsp;
+
+<a routerLink="/reports">Reports</a>
+&nbsp;
+
+<a routerLink="/payroll">Payroll</a>
+&nbsp;
+
+@if (auth.isLoggedIn() && auth.role() === 'admin') {
+
+  <a routerLink="/admin">Administration</a>
+  &nbsp;
+
+}
+
+@if (auth.isLoggedIn()) {
+
+  <button (click)="logout()">Logout</button>
+
+  <p>Current Role: {{ auth.role() }}</p>
+
+} @else {
+
+  <a routerLink="/login">Login</a>
+
+}
+
+<hr>
+
+<router-outlet></router-outlet>

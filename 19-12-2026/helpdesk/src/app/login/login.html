@@ -1,0 +1,26 @@
+<h2>Login</h2>
+
+<label for="username">Username: </label>
+<input id="username" type="text" name="username" #username>
+
+<br><br>
+
+<label for="password">Password: </label>
+<input id="password" type="password" name="password" #password>
+
+<br><br>
+
+<button (click)="login(username.value, password.value)">
+  Login
+</button>
+
+<p style="color: red">{{ errorMessage() }}</p>
+
+<p>Public Demo Credentials: emilys / emilyspass</p>
+<a href="#">Find normal user credentials</a>
+<hr>
+
+<p>Offline demonstration (simulated roles):</p>
+<button (click)="demoAdmin()" routerLink="/dashboard">Demo Admin</button>
+&nbsp;
+<button (click)="demoUser()" routerLink="/dashboard">Demo User</button>
