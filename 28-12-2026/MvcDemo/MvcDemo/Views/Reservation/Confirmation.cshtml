@@ -1,0 +1,32 @@
+﻿@{
+    ViewData["Title"] = "Booking Confirmation";
+}
+
+<h2>Booking Confirmation</h2>
+
+<p>
+    <b>Confirmation Message:</b>
+    @* @TempData["Message"] *@
+    @TempData.Peek("Message")
+</p>
+
+<p>
+    <b>Hotel Name:</b>
+    @ViewData["HotelName"]
+</p>
+
+<p>
+    <b>Room Type:</b>
+    @ViewBag.RoomType
+</p>
+
+<hr />
+
+<a asp-controller="Reservation"
+   asp-action="Book">
+    Book Again
+</a>
+
+@* @{
+    TempData.Keep("Message");
+} *@

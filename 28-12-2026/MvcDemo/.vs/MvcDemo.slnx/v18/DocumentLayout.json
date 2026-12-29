@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\MvcDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|d:\\projects\\mvcdemo\\mvcdemo\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|solutionrelative:mvcdemo\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|d:\\projects\\mvcdemo\\mvcdemo\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|solutionrelative:mvcdemo\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|d:\\projects\\mvcdemo\\mvcdemo\\views\\employee\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|solutionrelative:mvcdemo\\views\\employee\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|d:\\projects\\mvcdemo\\mvcdemo\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|solutionrelative:mvcdemo\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|d:\\projects\\mvcdemo\\mvcdemo\\views\\vehicle\\expensive.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|solutionrelative:mvcdemo\\views\\vehicle\\expensive.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|d:\\projects\\mvcdemo\\mvcdemo\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|solutionrelative:mvcdemo\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|d:\\projects\\mvcdemo\\mvcdemo\\views\\vehicle\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|solutionrelative:mvcdemo\\views\\vehicle\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|d:\\projects\\mvcdemo\\mvcdemo\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{148EA4B9-373D-4BBD-B31F-8E15993CC2E9}|MvcDemo\\MvcDemo.csproj|solutionrelative:mvcdemo\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Projects\\MvcDemo\\MvcDemo\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "MvcDemo\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "D:\\Projects\\MvcDemo\\MvcDemo\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "MvcDemo\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:49:39.861Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Projects\\MvcDemo\\MvcDemo\\Views\\Employee\\Register.cshtml",
+              "RelativeDocumentMoniker": "MvcDemo\\Views\\Employee\\Register.cshtml",
+              "ToolTip": "D:\\Projects\\MvcDemo\\MvcDemo\\Views\\Employee\\Register.cshtml",
+              "RelativeToolTip": "MvcDemo\\Views\\Employee\\Register.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:49:15.696Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\Projects\\MvcDemo\\MvcDemo\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "MvcDemo\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\Projects\\MvcDemo\\MvcDemo\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "MvcDemo\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:47:02.346Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Projects\\MvcDemo\\MvcDemo\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "MvcDemo\\Models\\Employee.cs",
+              "ToolTip": "D:\\Projects\\MvcDemo\\MvcDemo\\Models\\Employee.cs",
+              "RelativeToolTip": "MvcDemo\\Models\\Employee.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:46:35.884Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Expensive.cshtml",
+              "DocumentMoniker": "D:\\Projects\\MvcDemo\\MvcDemo\\Views\\Vehicle\\Expensive.cshtml",
+              "RelativeDocumentMoniker": "MvcDemo\\Views\\Vehicle\\Expensive.cshtml",
+              "ToolTip": "D:\\Projects\\MvcDemo\\MvcDemo\\Views\\Vehicle\\Expensive.cshtml",
+              "RelativeToolTip": "MvcDemo\\Views\\Vehicle\\Expensive.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwCoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:43:51.055Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Projects\\MvcDemo\\MvcDemo\\Views\\Vehicle\\Index.cshtml",
+              "RelativeDocumentMoniker": "MvcDemo\\Views\\Vehicle\\Index.cshtml",
+              "ToolTip": "D:\\Projects\\MvcDemo\\MvcDemo\\Views\\Vehicle\\Index.cshtml",
+              "RelativeToolTip": "MvcDemo\\Views\\Vehicle\\Index.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:43:03.647Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VehicleController.cs",
+              "DocumentMoniker": "D:\\Projects\\MvcDemo\\MvcDemo\\Controllers\\VehicleController.cs",
+              "RelativeDocumentMoniker": "MvcDemo\\Controllers\\VehicleController.cs",
+              "ToolTip": "D:\\Projects\\MvcDemo\\MvcDemo\\Controllers\\VehicleController.cs",
+              "RelativeToolTip": "MvcDemo\\Controllers\\VehicleController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwDwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:42:05.865Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "D:\\Projects\\MvcDemo\\MvcDemo\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "MvcDemo\\Models\\Vehicle.cs",
+              "ToolTip": "D:\\Projects\\MvcDemo\\MvcDemo\\Models\\Vehicle.cs",
+              "RelativeToolTip": "MvcDemo\\Models\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:41:11.736Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

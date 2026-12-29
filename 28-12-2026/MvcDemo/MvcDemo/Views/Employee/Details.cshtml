@@ -1,0 +1,42 @@
+﻿@model MVCdemo.Models.Employee
+
+@{
+    ViewData["Title"] = "Employee Details";
+}
+
+<h2>Employee Details</h2>
+
+<p class="text-success">
+    Employee registered successfully!
+</p>
+
+<p>
+    <b>Id:</b> @Model.Id
+</p>
+
+<p>
+    <b>Name:</b> @Model.Name
+</p>
+
+<p>
+    <b>Email:</b> @Model.Email
+</p>
+
+<p>
+    <b>Department:</b> @Model.Department
+</p>
+
+<p>
+    <b>Experience:</b> @Model.Experience years
+</p>
+
+<p>
+    <b>Salary:</b> @Model.Salary
+</p>
+
+<hr />
+
+<a asp-controller="Employee"
+   asp-action="Register">
+    Register Another Employee
+</a>

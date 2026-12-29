@@ -1,0 +1,43 @@
+﻿@model List<MVCdemo.Models.Vehicle>
+
+@{
+    ViewData["Title"] = "Vehicle Management";
+}
+
+<h2>Vehicle Management</h2>
+
+<p>
+    <b>Total Vehicles:</b> @ViewBag.TotalVehicles
+</p>
+
+<table class="table table-bordered">
+
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Brand</th>
+            <th>Model Name</th>
+            <th>Manufacturing Year</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var vehicle in Model)
+        {
+            <tr>
+                <td>@vehicle.Id</td>
+                <td>@vehicle.Brand</td>
+                <td>@vehicle.ModelName</td>
+                <td>@vehicle.ManufacturingYear</td>
+                <td>@vehicle.Price</td>
+            </tr>
+        }
+    </tbody>
+
+</table>
+
+<a asp-controller="Vehicle"
+   asp-action="Expensive">
+    View Vehicles Above ₹200000
+</a>
