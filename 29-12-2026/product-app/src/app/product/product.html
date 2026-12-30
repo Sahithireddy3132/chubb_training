@@ -1,0 +1,41 @@
+<h2>Product Catalog</h2>
+
+@if (errorMessage()) {
+    <p>{{ errorMessage() }}</p>
+}
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Image</th>
+            <th>Title</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @for (product of products(); track product.id) {
+            <tr>
+                <td>
+                    <img [src]="product.thumbnail"
+                         [alt]="product.title"
+                         width="70">
+                </td>
+
+                <td>{{ product.title }}</td>
+                <td>{{ product.category }}</td>
+                <td>₹ {{ product.price }}</td>
+                <td>{{ product.stock }}</td>
+
+                <td>
+                    <button [routerLink]="['/products', product.id]">
+                        View Details
+                    </button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
